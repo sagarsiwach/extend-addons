@@ -1,0 +1,22 @@
+{
+  "name": "@extend-addons/form-choice-limiter",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "build": "node ../../scripts/build.mjs form-choice-limiter",
+    "build:ui": "vite build src/ui --config src/ui/vite.config.ts",
+    "dev:ui": "vite src/ui --config src/ui/vite.config.ts",
+    "deploy": "node ../../scripts/build.mjs form-choice-limiter && cd dist && npx @google/clasp push"
+  },
+  "dependencies": {
+    "@extend-addons/shared": "workspace:*"
+  },
+  "devDependencies": {
+    "preact": "^10.25.0",
+    "vite": "^6.1.0",
+    "@preact/preset-vite": "^2.9.0",
+    "vite-plugin-singlefile": "^2.0.0"
+  }
+}
