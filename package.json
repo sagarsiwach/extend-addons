@@ -1,0 +1,22 @@
+{
+  "name": "extend-addons",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "build": "node scripts/build.mjs",
+    "dev:ui": "node scripts/dev-ui.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0",
+    "esbuild-gas-plugin": "^0.8.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  }
+}
